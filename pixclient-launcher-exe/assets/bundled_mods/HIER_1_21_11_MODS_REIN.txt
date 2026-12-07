@@ -1,0 +1,8 @@
+Die vier 26.2 / 26.3 Client-JARs (v2.0-26.2, v2.1-26.2, v2.2-26.2 und v2.2-26.3)
+werden von GitHub Actions automatisch inkl. Anti-Timer-Kick-Fix aus mods_src/ gebaut und hier eingebettet!
+
+Fuer die beiden aelteren 1.21.11-Versionen:
+- Lege deine bereits gebauten 1.21.11-JARs vor dem Build einfach hier hinein:
+    v1.8-1.21.11.jar
+    v2.0-1.21.11.jar
+- ODER lass v6.0 sie beim Start automatisch auf deinem PC in Downloads (inkl. Unterordner & GitHub-.zip Artefakte!) finden.
